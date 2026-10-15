@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 90dc337c6c446a943bdb5858b6418ea9
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - scoreText: {instanceID: 0}
+  - coinText: {instanceID: 0}
+  - gameOverPanel: {instanceID: 0}
+  - gameOverScoreText: {instanceID: 0}
+  - backgroundMusic: {instanceID: 0}
+  - gameOverSound: {instanceID: 0}
+  - coinSound: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
